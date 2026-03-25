@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Open Responses Agents - Sample pages for the AI chatbot application" />
+    <title>Open Responses Agents - Sample Pages</title>
+    <link rel="icon" href="./favicon.ico" />
+    <link rel="stylesheet" href="./sample/single_agent/assets/css/theme/carbon/app.css" />
+    <style>
+      /* Custom styles */
+      body {
+        margin: 0;
+        padding: 0;
+        min-height: 100vh;
+      }
+
+      .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 3rem 1.5rem;
+      }
+
+      .header {
+        margin-bottom: 3rem;
+        text-align: center;
+      }
+
+      .header__title {
+        font-size: 2.5rem;
+        font-weight: 600;
+        color: var(--ink);
+        margin: 0 0 1rem 0;
+        line-height: 1.2;
+      }
+
+      .header__description {
+        font-size: 1.125rem;
+        color: var(--muted);
+        margin: 0;
+        line-height: 1.6;
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+        margin-top: 2rem;
+      }
+
+      @media (min-width: 768px) {
+        .grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+
+      .tile {
+        background: var(--panel-strong);
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        padding: 2rem;
+        transition: all 0.2s ease;
+        text-decoration: none;
+        color: inherit;
+        display: block;
+        box-shadow: 0 2px 6px rgba(22, 22, 22, 0.04);
+      }
+
+      .tile:hover {
+        box-shadow: var(--shadow);
+        transform: translateY(-2px);
+        border-color: var(--accent);
+      }
+
+      .tile__header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 1rem;
+      }
+
+      .tile__title {
+        font-size: 1.5rem;
+        font-weight: 600;
+        color: var(--ink);
+        margin: 0;
+      }
+
+      .tile__icon {
+        width: 24px;
+        height: 24px;
+        color: var(--accent);
+      }
+
+      .tile__description {
+        font-size: 1rem;
+        color: var(--muted);
+        line-height: 1.6;
+        margin: 0 0 1.5rem 0;
+      }
+
+      .tile__path {
+        display: inline-block;
+        font-family: var(--font-mono);
+        font-size: 0.875rem;
+        color: var(--accent);
+        background: var(--accent-soft);
+        padding: 0.25rem 0.75rem;
+        border-radius: calc(var(--radius) / 2);
+        margin-top: 0.5rem;
+      }
+
+      .tile__badge {
+        display: inline-block;
+        font-size: 0.75rem;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+        padding: 0.25rem 0.5rem;
+        border-radius: calc(var(--radius) / 2);
+        margin-bottom: 0.5rem;
+      }
+
+      .tile__badge--single {
+        background: var(--teal-soft);
+        color: var(--teal);
+      }
+
+      .tile__badge--multi {
+        background: var(--accent-soft);
+        color: var(--accent);
+      }
+
+      .tile__badge--sample {
+        background: var(--purple-soft);
+        color: var(--purple);
+      }
+
+      .footer {
+        margin-top: 4rem;
+        padding-top: 2rem;
+        border-top: 1px solid var(--line);
+        text-align: center;
+        color: var(--muted);
+        font-size: 0.875rem;
+      }
+
+      /* Icon SVG */
+      .icon-arrow {
+        fill: none;
+        stroke: currentColor;
+        stroke-width: 2;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <!-- Header -->
+      <header class="header">
+        <h1 class="header__title">Open Responses Agents</h1>
+        <p class="header__description">
+          Browse the sample pages for the AI chatbot application.<br />
+          Select a sample to explore its behavior.
+        </p>
+      </header>
+
+      <!-- Sample grid -->
+      <div class="grid">
+        <!-- Single Agent sample -->
+        <a href="./sample/single_agent/index.html" class="tile">
+          <div class="tile__header">
+            <h2 class="tile__title">Single Agent</h2>
+            <svg class="tile__icon icon-arrow" viewBox="0 0 24 24">
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg>
+          </div>
+          <span class="tile__badge tile__badge--single">Single Agent</span>
+          <p class="tile__description">
+            A Vue 3 chat application that talks to a single AI agent.
+          </p>
+          <code class="tile__path">./sample/single_agent/index.html</code>
+        </a>
+
+        <!-- Multi Agent sample -->
+        <a href="./sample/multi_agent/index.html" class="tile">
+          <div class="tile__header">
+            <h2 class="tile__title">Multi Agent</h2>
+            <svg class="tile__icon icon-arrow" viewBox="0 0 24 24">
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg>
+          </div>
+          <span class="tile__badge tile__badge--multi">Multi Agent</span>
+          <p class="tile__description">
+            A collaborative chat application where multiple AI agents coordinate to solve complex tasks.
+          </p>
+          <code class="tile__path">./sample/multi_agent/index.html</code>
+        </a>
+
+        <!-- Responses sample -->
+        <a href="./sample/responses_sample/index.html" class="tile">
+          <div class="tile__header">
+            <h2 class="tile__title">Responses Sample</h2>
+            <svg class="tile__icon icon-arrow" viewBox="0 0 24 24">
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg>
+          </div>
+          <span class="tile__badge tile__badge--sample">Sample</span>
+          <p class="tile__description">
+            Demonstrates the basics of the Open Responses API, making it easy to validate behavior and learn response-handling patterns.
+          </p>
+          <code class="tile__path">./sample/responses_sample/index.html</code>
+        </a>
+      </div>
+
+      <!-- Footer -->
+      <footer class="footer">
+        <p>© 2026 Open Responses Agents</p>
+      </footer>
+    </div>
+  </body>
+</html>
